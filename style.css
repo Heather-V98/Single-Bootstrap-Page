@@ -1,0 +1,40 @@
+body {
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  .hero-section {
+    position: relative;
+    min-height: 100vh;
+    background: url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1400&q=80')
+      center center/cover no-repeat;
+  }
+  
+  .hero-section .overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+  }
+  
+  .hero-section h1 {
+    color: #fff;
+  }
+  
+  .hero-section .btn-primary {
+    background-color: #7b2ff7;
+    border: none;
+    transition: 0.3s ease;
+  }
+  
+  .hero-section .btn-primary:hover {
+    background-color: #9f5dfd;
+  }
+  
+  .nav-pills .nav-link {
+    color: #333;
+    border-radius: 20px;
+  }
+  
+  .nav-pills .nav-link.active {
+    background-color: #7b2ff7;
+  }
+  
